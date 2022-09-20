@@ -31,7 +31,8 @@ Para usar o ambiente via linha de comando na máquina Egeon:
 Para usar o ambiente pela interface do Jupyter da máquina Egeon através do localhost:
 
 1. Login Egeon;
-2. 2. Carregar o ambiente com o comando `source /home/carlos.bastarz/miniconda3/envs/readDiag/bin/activate`;
+2. Carregar o ambiente com o comando `source /home/carlos.bastarz/miniconda3/envs/readDiag/bin/activate`;
 3. Executar o comando `jupyter-notebook --no-browser` (no terminal será informado o endereço `http://localhost:YYYY/`, onde `YYYY` representa a porta onde o Jupyter está sendo executado e ela pode variar, eg., `8888`);
+![Screenshot from 2022-09-20 17-06-15](https://user-images.githubusercontent.com/18047029/191353798-7fabb0f0-f539-4b10-81e3-25b473ff9468.png)
 4. Na sua máquina local (localhost), execute o comando `ssh -N -f -L localhost:XXXX:localhost:YYYY usuario@egeon`. No comando, deverá ser indicada uma porta `XXXX` (eg., `8890`) para a qual será redirecionada a porta `YYYY` da Egeon;
 5. Acesso o endereço pelo seu navegador local: `localhost:XXXX`
